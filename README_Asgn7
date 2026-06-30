@@ -1,0 +1,121 @@
+CS426 - Cat is Liquid
+Team: Tiffany Li, Yebeen Seo, Nurali Kunayev
+
+Assignment 07: Alpha Release (UI, Sound, and Testing)
+
+[UI DESIGN CHANGES]
+1) Pin Progress Tracker (Top-right HUD)
+  - Added/maintained a dedicated HUD card showing access key progress (PINS x/4).
+  - Styled it to match our game’s UI theme (dark panel + mint accent text).
+  - Goal: Make objective progress visible at all times so players understand what remains before exit unlock.
+
+2) In-world Guide Poster
+  - Implemented a world-space guide poster in the starting area wall.
+  - Poster includes controls + short rule summary (solid/liquid behavior and objective).
+  - Goal: Replace cluttered floating helper text with an in-world, readable instruction source that fits the lab setting.
+
+3) Security Camera Alert UI
+  - Added center warning UI when camera detection starts: “CAMERA DETECTED”.
+  - Added countdown timer text under it (tracks detection window before respawn).
+  - Added red warning mood feedback (vignette/pulse style) and tuned spacing/font alignment for readability.
+  - Goal: Improve clarity and tension so players understand risk timing and can react.
+
+4) Liquid Form Timer UI
+  - Added a dedicated liquid-form timer that appears while the player is in liquid form.
+  - Displays how much liquid time remains before the player must reform.
+  - Goal: Help players manage the liquid mechanic as a limited resource and plan movement more carefully.
+
+5) Liquid Form Visual State Feedback
+  - Added liquid-state screen feedback using a pulsing aura / border effect while the player is in liquid form.
+  - Goal: Make the current form immediately recognizable without needing the player to infer it only from the character model.
+
+6) Reform Warning UI
+  - Added a “Cannot Reform Here” warning when the player tries to return to solid form in a blocked space.
+  - Goal: Clearly explain failed reform attempts and reduce confusion when the action does not work.
+
+7) Main menu
+  - created overlay main menu
+  - centralized UI with manager script that switches between the main menu and the setting panels
+  - goal: provide user control and freedom of their gameplay
+
+8) Setting Prefab & Volume Control
+  - created a setting panel prefab to use across both the main menu and game scenes
+  - feature a fully functional volume slider with real-time percentage text update
+  - goal: ensure UI consistency and allow players to adjust the audio level 
+
+9) Pause system
+  - create in-game pause menu trigger by the escape key
+  - using manager script to freeze game physics and switch to the setting panel
+  - goal: provide user control and freedom of their gameplay
+
+UI Design Rationale
+- Kept visual consistency across HUD elements (color palette, typography feel, panel style).
+- Reduced ambiguity by turning hidden states into explicit feedback (pin count, warning state, timer).
+- Supported gameplay pacing: readable objective UI + immediate danger UI.
+- Improved readability of the liquid mechanic by separately showing remaining liquid time, active liquid state, and blocked reform feedback.
+
+
+[SOUND DESIGN CHANGES]
+1) Jump SFX
+  - Connected Jump_8.wav to player jump action.
+  - Trigger: each successful solid-form jump.
+  - Purpose: instant movement feedback and better control feel.
+
+2) Camera Detection Alert SFX
+  - Connected Powerup_8.wav to camera detected warning state.
+  - Trigger: while detection warning is active (replayed to cover the full detection window).
+  - Purpose: strengthen urgency and support visual warning UI.
+
+3) Background Music Loop
+  - Added Shadow Circuit_Full as background music.
+  - Configured to loop automatically after track end.
+  - Purpose: maintain consistent atmosphere during longer play sessions and demos.
+
+4) Liquid Form Ambient SFX
+  - Added a looping ambient sound for liquid form.
+  - Trigger: while the player is currently in liquid form.
+  - Purpose: make the transformation state feel distinct and reinforce that liquid mode is an active gameplay state, not only a visual change.
+
+5) Reform Failure SFX
+  - Added a sound for the “cannot reform here” case.
+  - Trigger: when the player attempts to return to solid form in a blocked space.
+  - Purpose: give immediate feedback for failed reform attempts and help explain why the action did not work.
+
+6) Pin Interaction SFX
+  - Added a sound when the player presses E to activate a pin.
+  - Trigger: when a pin is successfully accessed/activated.
+  - Purpose: confirm interaction success and make progression actions feel more responsive and rewarding.
+
+7) Menu background loop
+  - Added EFM_SciFi_Ambient_Loop_1_64BPM as background music
+  - Configured to loop automatically
+  - Purpose: Immerses the player into the Sci-Fi theme
+
+8) Interactive UI Audio
+  - Added audio for forward navigation (Play, opening setting, pausing)
+  - Added audio for backward navigation (Resume, closing setting, quit)
+  - Purpose: provide a distinct audio queue for UI changes
+
+Sound Design Rationale
+- Mapped sound to high-impact gameplay events (movement, danger, overall mood).
+- Prioritized clear player feedback over volume-heavy layering.
+- Balanced utility (state feedback) and immersion (ambient continuity).
+
+[HOW THESE CHANGES SUPPORT GAMEPLAY/THEME]
+These additions make the alpha build easier to read and more playable:
+- Players always know objective progress (pin tracker),
+- understand controls/rules in-world (guide poster),
+- and receive clear danger timing feedback (camera warning + countdown + alert sound).
+Combined with looping BGM, the game now feels more cohesive as a stealth-puzzle lab escape experience.
+- and receive clearer transformation feedback through the liquid timer, liquid visual effect, and reform warning UI.
+
+[ASSETS / CREDITS USED IN CHANGES]
+- Jump SFX: Jump_8.wav (VOiD1 Gaming - HALFTONE SFX PACK LITE)
+- Alert SFX: Powerup_8.wav (VOiD1 Gaming - HALFTONE SFX PACK LITE)
+- BGM: Shadow Circuit_Full (ULTRA FORGE STUDIO - Low-Fi Sci-Fi Starter Pack)
+- Liquid Form Ambient SFX: Ambient_2.wav (VOiD1 Gaming - HALFTONE SFX PACK LITE)
+- Reform Failure SFX: Cancel_6.wav (VOiD1 Gaming - HALFTONE SFX PACK LITE)
+- Pin Interaction SFX: Collectibles_3.wav (VOiD1 Gaming - HALFTONE SFX PACK LITE)
+- UI Forward SFX: button_24 (VOiD1 Gaming - HALFTONE SFX PACK LITE)
+- UI Back SFX: Exit_2 (VOiD1 Gaming - HALFTONE SFX PACK LITE)
+- Menu BGM: EFM_SciFi_Ambient_Loop_1_64BPM (EFM SciFi Loop Vol.1)

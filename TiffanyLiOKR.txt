@@ -1,0 +1,4 @@
+Complete level design sketches and finalize the core Design Document -- Fri by 10pm (estimate: 4 hrs)
+Develop and integrate the interactive quiz puzzle feature -- Sat by 12pm (estimate: 6 hrs)
+Added more pin blocks and environment building -- Sun by 10pm (estimate: 2 hrs)
+Conduct playtesting, debugging, and record the final prototype demo video -- Sun by 11pm (estimate: 4 hrs)

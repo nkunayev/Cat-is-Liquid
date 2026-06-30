@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7881c76f09d0a5c4ab1606af162d909b, type: 3}
+  m_Name: M-Math
+  m_EditorClassIdentifier: Assembly-CSharp::QuizQuestion
+  questionText: If a 10 pound solid cat turns into a puddle of liquid, what is the
+    mass of the liquid cat?
+  answers:
+  - 2.5 Ib
+  - 8 Ib
+  - 5 Ib
+  - 10 Ib
+  correctAnswerIndex: 3
+  difficultyLevel: 1

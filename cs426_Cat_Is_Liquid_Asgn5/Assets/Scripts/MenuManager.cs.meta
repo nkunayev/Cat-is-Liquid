@@ -1,0 +1,27 @@
+fileFormatVersion: 2
+guid: c9fcb27cb9b45b042abfdc2fe6bbd70d
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - settingsPanel: {instanceID: 0}
+  - volumeSlider: {instanceID: 0}
+  - volumeText: {instanceID: 0}
+  - fontOverride: {instanceID: 0}
+  - menuCatSprite: {instanceID: 0}
+  - menuCatTexture: {fileID: 2800000, guid: e8ce3137399b54b22abae47102826c75, type: 3}
+  - titleText: {instanceID: 0}
+  - storyText: {instanceID: 0}
+  - startButtonText: {instanceID: 0}
+  - quitButtonText: {instanceID: 0}
+  - instructionButtonText: {instanceID: 0}
+  - instructionHeaderText: {instanceID: 0}
+  - instructionBodyText: {instanceID: 0}
+  - uiSource: {instanceID: 0}
+  - clickSound: {instanceID: 0}
+  - backSound: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

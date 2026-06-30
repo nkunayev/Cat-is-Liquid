@@ -1,0 +1,5 @@
+Implement player movement, jumping, and solid/liquid switching mechanics -- Fri Mar 20 by 6:30pm (estimate: 3 hrs)
+Add camera-relative movement, mouse look, and basic control fixes -- Fri Mar 20 by 7:30pm (estimate: 2 hrs)
+Build and connect the 2-pin door unlock system -- Fri Mar 20 by 8:30pm (estimate: 2 hrs)
+Develop the matching puzzle and basic interaction logic -- Fri Mar 20 by 9:30pm (estimate: 2 hrs)
+Add and test the quiz system for the prototype -- Sat Mar 21 by 12:00pm (estimate: 3 hrs)

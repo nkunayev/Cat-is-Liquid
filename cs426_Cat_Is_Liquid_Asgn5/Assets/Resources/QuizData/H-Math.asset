@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7881c76f09d0a5c4ab1606af162d909b, type: 3}
+  m_Name: H-Math
+  m_EditorClassIdentifier: Assembly-CSharp::QuizQuestion
+  questionText: A lab beaker holds exactly 2 liters. The liquid cat takes up 3 liters
+    of space. Will the cat fit?
+  answers:
+  - Yes
+  - No, it overflows
+  - No, it evaporates
+  - No, it shrinks
+  correctAnswerIndex: 1
+  difficultyLevel: 2

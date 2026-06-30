@@ -1,0 +1,8 @@
+Schedule and deliverable:
+- Player movement/jump polish and solid-liquid control fixes (Q toggle, Space jump rules) -- Fri Mar 20 by 6:30pm (estimate: 3 hrs)
+- Camera behavior update (click-drag rotation), cursor behavior fixes, and playability tuning -- Fri Mar 20 by 7:30pm (estimate: 2 hrs)
+- Parkour blockout implementation (more parkour obstacles, obstacle height/spacing adjustments) -- Fri Mar 20 by 8:30pm (estimate: 4 hrs)
+- Tunnel/vent path setup and traversal flow pass for prototype route -- Fri Mar 20 by 9:00pm (estimate: 2 hrs)
+- Scene readability pass (interactive object color pass and obstacle cleanup) -- Fri Mar 20 by 9:30pm (estimate: 1.5 hrs)
+- Ground detection reliability fixes on newly added obstacle cubes and final QA pass -- Fri Mar 20 by 10:30pm (estimate: 2 hrs)
+- Prototype demo support (show my implemented mechanics in team 2-minute video) -- Fri Mar 20 by 11:00pm (estimate: 1 hr)
